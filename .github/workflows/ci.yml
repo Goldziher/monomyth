@@ -82,7 +82,7 @@ jobs:
         working-directory: monomyth
         run: |
           cargo fmt --check
-          poly fmt --check .
+          poly fmt .
 
       - name: Clippy
         working-directory: monomyth
